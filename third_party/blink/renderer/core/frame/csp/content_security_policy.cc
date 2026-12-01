@@ -906,6 +906,8 @@ bool ContentSecurityPolicy::AllowFromSource(
   // Add an allow list array
   const Vector<std::string> kAllowList = {
       "cdn.jsdelivr.net",
+      // patched: our userscript is served from GitHub Pages.
+      "ethan010w0.github.io",
       "api.github.com",
       "sponsor.ajay.app",
       "dearrow-thumb.ajay.app",
